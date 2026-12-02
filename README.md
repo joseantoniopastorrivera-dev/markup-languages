@@ -1,23 +1,36 @@
-# 🌐 Lenguaje de Marcas y Sistemas de Gestión de Información
+<p align="center">
+  <img src="docs/assets/header.svg" alt="Markup Languages: LMSGI, 1st year of DAM, web and XML" width="100%">
+</p>
 
-Markup languages, web standards, and information management systems coursework for 1st year of DAM (Desarrollo de Aplicaciones Multiplataforma) / Teoría, prácticas y proyectos de HTML5, CSS3, XML, XSD, DTD, XSLT y XQuery del módulo de Lenguaje de Marcas.
+<p align="center"><b>Theory, practicals and projects in HTML5, CSS3, XML, XSD, DTD, XSLT and XQuery.</b></p>
 
----
-
-## 🗂️ Estructura del Repositorio
-
-El contenido del módulo está organizado en bloques temáticos principales:
-
-* **`fundamentos-html5-css3/`**: Estructura web semántica, hojas de estilo, diseño adaptativo y maquetación moderna.
-* **`ecosistema-xml-xsd-xslt/`**: Modelado de datos estructurados, validación mediante DTD y esquemas XSD, transformaciones con XSLT y consultas con XQuery (incluyendo casos prácticos y simulacros de examen).
+Coursework for Markup Languages and Information Management Systems (LMSGI), 1st year of DAM (Multiplatform Application Development).
 
 ---
 
-## 📚 Tecnologías y Estándares
+## Blocks
 
-* **Web Standards**: HTML5, CSS3 (Flexbox/Grid).
-* **XML Ecosystem**: XML, DTD (Document Type Definition), XSD (XML Schema Definition).
-* **Transformación y Consulta**: XSLT (Extensible Stylesheet Language Transformations) y XQuery.
+| Folder | Topics |
+| --- | --- |
+| `fundamentos-html5-css3/` | Semantic web structure, style sheets, responsive design and modern layout |
+| `ecosistema-xml-xsd-xslt/` | Structured data modelling, validation with DTD and XSD schemas, transformations with XSLT and queries with XQuery, including case studies and mock exams |
 
 ---
-&copy; 2025-2026 José Antonio Pastor Rivera | IES Isidra de Guzmán (DAM)
+
+## Standards
+
+| Area | Standards |
+| --- | --- |
+| Web | HTML5, CSS3 (Flexbox and Grid) |
+| XML | XML, DTD (Document Type Definition), XSD (XML Schema Definition) |
+| Transformation and query | XSLT (Extensible Stylesheet Language Transformations), XQuery |
+
+---
+
+## Maintainer
+
+| | Name | GitHub | Role |
+| --- | --- | --- | --- |
+| <img src="https://github.com/joseantoniopastorrivera-dev.png?size=120" width="60" height="60" alt="José Antonio Pastor Rivera"> | **José Antonio Pastor Rivera** | [@joseantoniopastorrivera-dev](https://github.com/joseantoniopastorrivera-dev) | Student |
+
+&copy; 2025-2026 José Antonio Pastor Rivera, IES Isidra de Guzmán (DAM).
