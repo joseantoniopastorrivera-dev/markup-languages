@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="ejercicio15.xsl"?>
+<!-- Datos del ejercicio 15: valoraciones de restaurantes -->
+<guia>
+    <restaurante ciudad="Madrid"><nombre>La Tasca</nombre><estrellas>4</estrellas></restaurante>
+    <restaurante ciudad="Toledo"><nombre>El Cigarral</nombre><estrellas>5</estrellas></restaurante>
+    <restaurante ciudad="Madrid"><nombre>Casa Pepe</nombre><estrellas>2</estrellas></restaurante>
+    <restaurante ciudad="Madrid"><nombre>Sushi Go</nombre><estrellas>3</estrellas></restaurante>
+    <restaurante ciudad="Toledo"><nombre>Mesón Real</nombre><estrellas>1</estrellas></restaurante>
+</guia>
