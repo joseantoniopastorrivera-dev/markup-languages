@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="ejercicio14.xsl"?>
+<!-- Datos del ejercicio 14: un cliente en el formato antiguo del sistema -->
+<clientes>
+    <cliente id="C1" alta="2024-03-01">
+        <nombre>Ana García</nombre>
+        <telefono>600111222</telefono>
+        <notaInterna>Paga siempre tarde</notaInterna>
+        <direccion><calle>Mayor 3</calle><ciudad>Madrid</ciudad></direccion>
+    </cliente>
+    <cliente id="C2" alta="2025-09-15">
+        <nombre>Luis Martín</nombre>
+        <telefono>600333444</telefono>
+        <direccion><calle>Real 10</calle><ciudad>Toledo</ciudad></direccion>
+    </cliente>
+</clientes>
