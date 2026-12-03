@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="ejercicio11.xsl"?>
+<!-- Datos del ejercicio 11: plantilla de una empresa -->
+<empresa>
+    <empleado dpto="Desarrollo"><nombre>Ana</nombre><sueldo>2400</sueldo></empleado>
+    <empleado dpto="Sistemas"><nombre>Luis</nombre><sueldo>2100</sueldo></empleado>
+    <empleado dpto="Desarrollo"><nombre>Sara</nombre><sueldo>2650</sueldo></empleado>
+    <empleado dpto="Ventas"><nombre>Hugo</nombre><sueldo>1800</sueldo></empleado>
+    <empleado dpto="Sistemas"><nombre>Eva</nombre><sueldo>2300</sueldo></empleado>
+    <empleado dpto="Desarrollo"><nombre>Iker</nombre><sueldo>1950</sueldo></empleado>
+</empresa>
