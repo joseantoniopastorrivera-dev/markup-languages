@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<!--
+  Autor: JAPR · Fecha: 03/12/2026
+  Enunciado: maqueta una factura en HTML. Los datos del emisor y del cliente van en dos bloques
+  <address>; las líneas de la factura, en una tabla con thead, tbody y tfoot:
+  - columnas: concepto, cantidad, precio unitario e importe; los números alineados a la derecha;
+  - el tfoot tiene tres filas (base imponible, IVA 21 % y total), con una celda que ocupa las tres
+    primeras columnas (colspan) y el valor en la cuarta;
+  - usa <abbr> para "IVA" y "NIF" con su significado en title, y <data> para los importes.
+  Comprueba a mano que las cuentas cuadran.
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Factura 2026/0142</title>
+    <style>
+        table { border-collapse: collapse; width: 100%; max-width: 640px; }
+        th, td { border-bottom: 1px solid #ccc; padding: 6px; }
+        .num { text-align: right; }
+        tfoot th { text-align: right; }
+    </style>
+</head>
+<body>
+    <h1>Factura nº 2026/0142</h1>
+    <p>Fecha: <time datetime="2026-12-03">3 de diciembre de 2026</time></p>
+
+    <h2>Emisor</h2>
+    <address>
+        Informática Henares S.L.<br>
+        <abbr title="Número de Identificación Fiscal">NIF</abbr>: B00000000<br>
+        Calle Libreros, 10 · Alcalá de Henares
+    </address>
+
+    <h2>Cliente</h2>
+    <address>
+        Academia Isidra<br>
+        <abbr title="Número de Identificación Fiscal">NIF</abbr>: B11111111
+    </address>
+
+    <table>
+        <thead>
+            <tr>
+                <th scope="col">Concepto</th>
+                <th scope="col" class="num">Cantidad</th>
+                <th scope="col" class="num">Precio</th>
+                <th scope="col" class="num">Importe</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>Ratón inalámbrico</td>
+                <td class="num">10</td>
+                <td class="num"><data value="12.50">12,50 €</data></td>
+                <td class="num"><data value="125.00">125,00 €</data></td>
+            </tr>
+            <tr>
+                <td>Teclado mecánico</td>
+                <td class="num">5</td>
+                <td class="num"><data value="45.00">45,00 €</data></td>
+                <td class="num"><data value="225.00">225,00 €</data></td>
+            </tr>
+            <tr>
+                <td>Hora de soporte técnico</td>
+                <td class="num">3</td>
+                <td class="num"><data value="30.00">30,00 €</data></td>
+                <td class="num"><data value="90.00">90,00 €</data></td>
+            </tr>
+        </tbody>
+        <!-- tfoot: resumen de la tabla; colspan="3" junta las tres primeras columnas -->
+        <tfoot>
+            <tr>
+                <th scope="row" colspan="3">Base imponible</th>
+                <td class="num"><data value="440.00">440,00 €</data></td>
+            </tr>
+            <tr>
+                <th scope="row" colspan="3"><abbr title="Impuesto sobre el Valor Añadido">IVA</abbr> 21 %</th>
+                <td class="num"><data value="92.40">92,40 €</data></td>
+            </tr>
+            <tr>
+                <th scope="row" colspan="3">Total</th>
+                <td class="num"><strong><data value="532.40">532,40 €</data></strong></td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>

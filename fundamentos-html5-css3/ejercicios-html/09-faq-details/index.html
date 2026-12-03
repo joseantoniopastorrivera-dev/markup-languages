@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<!--
+  Autor: JAPR · Fecha: 03/12/2026
+  Enunciado: crea la página de preguntas frecuentes de un ciclo formativo sin JavaScript:
+  - cada pregunta es un <details> con su <summary>; la primera aparece abierta (open);
+  - agrupa las preguntas en dos secciones con su h2;
+  - en las preguntas de la sección "Matrícula" usa el atributo name con el mismo valor para que, al
+    abrir una, se cierren las demás (acordeón exclusivo, soportado por los navegadores actuales);
+  - dentro de una respuesta incluye una lista y un enlace; en otra, un <mark> para resaltar una fecha.
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Preguntas frecuentes · DAM</title>
+</head>
+<body>
+    <h1>Preguntas frecuentes de DAM</h1>
+
+    <section>
+        <h2>Matrícula</h2>
+        <!-- Mismo name: funcionan como un acordeón, solo uno abierto a la vez -->
+        <details name="matricula" open>
+            <summary>¿Cuándo es el plazo de matrícula?</summary>
+            <p>Del <mark>1 al 15 de julio</mark> para los alumnos admitidos.</p>
+        </details>
+        <details name="matricula">
+            <summary>¿Qué documentos necesito?</summary>
+            <ul>
+                <li>DNI o NIE.</li>
+                <li>Título de Bachillerato o equivalente.</li>
+                <li>Una fotografía reciente.</li>
+            </ul>
+        </details>
+        <details name="matricula">
+            <summary>¿Puedo matricularme a distancia?</summary>
+            <p>Sí: consulta la <a href="#modalidades">sección de modalidades</a>.</p>
+        </details>
+    </section>
+
+    <section id="modalidades">
+        <h2>Modalidades y prácticas</h2>
+        <!-- Sin name: cada uno se abre y se cierra por su cuenta -->
+        <details>
+            <summary>¿Qué diferencia hay entre presencial y a distancia?</summary>
+            <p>En la modalidad a distancia el contenido está en el aula virtual y los exámenes son presenciales.</p>
+        </details>
+        <details>
+            <summary>¿Cuándo se hacen las prácticas en empresa?</summary>
+            <p>En el segundo curso, en el tercer trimestre.</p>
+        </details>
+    </section>
+</body>
+</html>

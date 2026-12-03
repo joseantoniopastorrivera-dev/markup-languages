@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<!--
+  Autor: JAPR · Fecha: 03/12/2026
+  Enunciado: crea un glosario de términos de lenguajes de marcas con una lista de descripción (dl):
+  - ordénalo alfabéticamente y pon un índice de letras arriba con enlaces a cada letra;
+  - el término va en <dt> marcado con <dfn> (es donde se define) y la definición en <dd>;
+  - un término puede tener dos definiciones (dos dd seguidos) y dos términos pueden compartir
+    definición (dos dt seguidos);
+  - usa <abbr> en las siglas y <code> en las etiquetas;
+  - agrupa cada letra en un <div> dentro del dl (es lo único que HTML permite agrupar ahí).
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Glosario de lenguajes de marcas</title>
+</head>
+<body>
+    <h1>Glosario</h1>
+
+    <nav aria-label="Letras">
+        <a href="#letra-d">D</a> · <a href="#letra-e">E</a> · <a href="#letra-x">X</a>
+    </nav>
+
+    <dl>
+        <div id="letra-d">
+            <dt><dfn><abbr title="Document Object Model">DOM</abbr></dfn></dt>
+            <dd>Representación en forma de árbol de un documento HTML o XML.</dd>
+            <!-- Segunda definición del mismo término -->
+            <dd>Interfaz que permite a JavaScript leer y cambiar ese árbol.</dd>
+
+            <dt><dfn><abbr title="Document Type Definition">DTD</abbr></dfn></dt>
+            <dd>Conjunto de reglas que indica qué elementos y atributos puede tener un documento XML y en qué orden.</dd>
+        </div>
+
+        <div id="letra-e">
+            <!-- Dos términos que comparten una misma definición -->
+            <dt><dfn>Elemento vacío</dfn></dt>
+            <dt><dfn>Elemento de autocierre</dfn></dt>
+            <dd>Elemento que no tiene contenido ni etiqueta de cierre, como <code>&lt;br&gt;</code> o <code>&lt;img&gt;</code>.</dd>
+
+            <dt><dfn>Etiqueta</dfn></dt>
+            <dd>Marca entre <code>&lt;</code> y <code>&gt;</code> que abre o cierra un elemento.</dd>
+        </div>
+
+        <div id="letra-x">
+            <dt><dfn><abbr title="XML Schema Definition">XSD</abbr></dfn></dt>
+            <dd>Lenguaje, escrito a su vez en XML, para validar documentos XML con tipos de datos.</dd>
+
+            <dt><dfn><abbr title="Extensible Stylesheet Language Transformations">XSLT</abbr></dfn></dt>
+            <dd>Lenguaje para transformar un documento XML en otro formato, como HTML o texto.</dd>
+        </div>
+    </dl>
+</body>
+</html>

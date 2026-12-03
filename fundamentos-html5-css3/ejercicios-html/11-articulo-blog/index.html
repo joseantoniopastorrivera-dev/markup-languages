@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<!--
+  Autor: JAPR · Fecha: 03/12/2026
+  Enunciado: marca una entrada de blog con toda la semántica de texto de HTML5:
+  - article con header (título, autor con rel="author" y fecha con time) y footer (etiquetas);
+  - una cita larga (blockquote con cite) y una corta en línea (<q>), con el título de la obra en <cite>;
+  - texto con énfasis (<em>), importancia (<strong>), texto borrado e insertado (<del> e <ins> con
+    datetime) y un término técnico en otro idioma con lang="en";
+  - un bloque de código con <pre><code> y una nota a pie con <sup> y un enlace a ella;
+  - comentarios de lectores como article dentro del article principal.
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Por qué aprender XML en 2026</title>
+</head>
+<body>
+    <article>
+        <header>
+            <h1>Por qué aprender XML en 2026</h1>
+            <p>Por <a href="/autores/japr" rel="author">JAPR</a> ·
+               <time datetime="2026-12-03T10:00">3 de diciembre de 2026</time></p>
+        </header>
+
+        <p>Mucha gente cree que XML está <em>pasado de moda</em>, pero sigue en los ficheros de
+           configuración, en los documentos de oficina y en el <span lang="en">Android manifest</span>.</p>
+
+        <!-- del e ins dejan ver una corrección y cuándo se hizo -->
+        <p>Lo usan <del datetime="2026-12-04">todos</del> <ins datetime="2026-12-04">muchos</ins> proyectos
+           Java con Maven<sup><a href="#nota1" id="ref1">1</a></sup>.</p>
+
+        <blockquote cite="https://www.w3.org/TR/xml/">
+            <p>XML describe una clase de objetos de datos llamados documentos XML.</p>
+        </blockquote>
+        <p>Como dice la especificación <cite>Extensible Markup Language (XML) 1.0</cite>,
+           <q>es un subconjunto de SGML</q>.</p>
+
+        <p><strong>Consejo:</strong> valida siempre tus documentos antes de usarlos.</p>
+
+        <pre><code>&lt;dependency&gt;
+    &lt;groupId&gt;org.example&lt;/groupId&gt;
+&lt;/dependency&gt;</code></pre>
+
+        <section>
+            <h2>Comentarios</h2>
+            <!-- Un comentario es contenido independiente: también es un article -->
+            <article>
+                <p><b>Lucía</b> · <time datetime="2026-12-03T12:30">hace 2 horas</time></p>
+                <p>¡Justo lo que estamos dando en clase!</p>
+            </article>
+        </section>
+
+        <footer>
+            <p id="nota1"><sup>1</sup> El fichero <code>pom.xml</code>. <a href="#ref1">Volver al texto</a></p>
+            <p>Etiquetas: <a href="/tag/xml" rel="tag">XML</a>, <a href="/tag/lmsgi" rel="tag">LMSGI</a></p>
+        </footer>
+    </article>
+</body>
+</html>
