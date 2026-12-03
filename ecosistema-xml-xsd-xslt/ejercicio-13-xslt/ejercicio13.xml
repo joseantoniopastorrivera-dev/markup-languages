@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="ejercicio13.xsl"?>
+<!-- Datos del ejercicio 13: enlaces y fotos de una página de recursos -->
+<recursos>
+    <enlace url="https://developer.mozilla.org/es/" externo="si">MDN Web Docs</enlace>
+    <enlace url="https://www.w3.org/TR/xslt-10/" externo="si">Especificación XSLT 1.0</enlace>
+    <enlace url="ejercicio12.xml">Ejercicio anterior</enlace>
+    <foto archivo="playa.jpg" ancho="320" destacada="si">Atardecer en la playa</foto>
+    <foto archivo="montana.jpg" ancho="240">Cumbre nevada</foto>
+</recursos>
