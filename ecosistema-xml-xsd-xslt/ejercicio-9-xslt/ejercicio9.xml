@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="ejercicio9.xsl"?>
+<!-- Datos del ejercicio 9: resultados de una carrera popular -->
+<carrera nombre="10K Isidra" fecha="2026-11-29">
+    <corredor dorsal="101" sexo="F"><nombre>Marta</nombre><segundos>2710</segundos></corredor>
+    <corredor dorsal="102" sexo="M"><nombre>Jorge</nombre><segundos>2455</segundos></corredor>
+    <corredor dorsal="103" sexo="F"><nombre>Lucía</nombre><segundos>2390</segundos></corredor>
+    <corredor dorsal="104" sexo="M"><nombre>Pedro</nombre><segundos>3120</segundos></corredor>
+    <corredor dorsal="105" sexo="M"><nombre>Iván</nombre><segundos>2601</segundos></corredor>
+</carrera>
