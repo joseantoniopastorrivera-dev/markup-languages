@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<!--
+  Autor: JAPR · Fecha: 03/12/2026
+  Enunciado: crea una encuesta de satisfacción del curso con todos estos controles:
+  - grupo de botones de opción (radio) con el mismo name para la valoración general, uno marcado;
+  - casillas (checkbox) para elegir los temas que más han gustado;
+  - un control deslizante (range) de 0 a 10 con su valor mostrado en un <output>;
+  - un campo numérico (number) con min, max y step para las horas de estudio semanales;
+  - una lista de sugerencias para un campo de texto con <datalist>;
+  - un área de texto (textarea) para comentarios, con placeholder y límite de caracteres;
+  - un campo oculto (hidden) con el código de la encuesta y un botón de envío deshabilitado de muestra.
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Encuesta del curso</title>
+</head>
+<body>
+    <h1>Encuesta de satisfacción</h1>
+
+    <!-- oninput actualiza el output cada vez que se mueve el deslizador (única línea de JS) -->
+    <form action="/encuesta" method="post" oninput="nota.value = recomendar.value">
+        <input type="hidden" name="codigo" value="DAM-2026-T1">
+
+        <fieldset>
+            <legend>¿Qué te ha parecido el curso?</legend>
+            <!-- Mismo name: solo se puede elegir una opción del grupo -->
+            <input type="radio" id="v1" name="valoracion" value="mal"><label for="v1">Mal</label>
+            <input type="radio" id="v2" name="valoracion" value="regular"><label for="v2">Regular</label>
+            <input type="radio" id="v3" name="valoracion" value="bien" checked><label for="v3">Bien</label>
+            <input type="radio" id="v4" name="valoracion" value="genial"><label for="v4">Genial</label>
+        </fieldset>
+
+        <fieldset>
+            <legend>Temas que más te han gustado</legend>
+            <!-- Las casillas se pueden marcar varias a la vez; se envía un valor por cada casilla marcada -->
+            <input type="checkbox" id="t1" name="temas" value="html"><label for="t1">HTML</label>
+            <input type="checkbox" id="t2" name="temas" value="css"><label for="t2">CSS</label>
+            <input type="checkbox" id="t3" name="temas" value="xml"><label for="t3">XML</label>
+            <input type="checkbox" id="t4" name="temas" value="xslt"><label for="t4">XSLT</label>
+        </fieldset>
+
+        <p>
+            <label for="recomendar">¿Lo recomendarías? (0-10)</label>
+            <input type="range" id="recomendar" name="recomendar" min="0" max="10" value="7">
+            <output name="nota" for="recomendar">7</output>
+        </p>
+
+        <p>
+            <label for="horas">Horas de estudio a la semana</label>
+            <input type="number" id="horas" name="horas" min="0" max="40" step="0.5" value="5">
+        </p>
+
+        <p>
+            <label for="editor">Editor que usas</label>
+            <!-- list conecta el input con el datalist: sugiere, pero deja escribir otra cosa -->
+            <input type="text" id="editor" name="editor" list="editores">
+            <datalist id="editores">
+                <option value="Visual Studio Code"></option>
+                <option value="IntelliJ IDEA"></option>
+                <option value="NetBeans"></option>
+                <option value="Notepad++"></option>
+            </datalist>
+        </p>
+
+        <p>
+            <label for="comentarios">Comentarios</label><br>
+            <textarea id="comentarios" name="comentarios" rows="4" cols="50" maxlength="500"
+                      placeholder="Cuéntanos qué mejorarías (máximo 500 caracteres)"></textarea>
+        </p>
+
+        <p>
+            <button type="submit">Enviar encuesta</button>
+            <!-- disabled: el botón se ve pero no se puede pulsar -->
+            <button type="button" disabled>Guardar borrador (próximamente)</button>
+        </p>
+    </form>
+</body>
+</html>
