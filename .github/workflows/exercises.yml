@@ -1,0 +1,33 @@
+name: Exercises
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  html-css:
+    name: Check HTML and CSS exercises
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Check structure, ids, links, labels and selectors
+        run: >-
+          python3 .github/scripts/check_html_css.py
+          fundamentos-html5-css3/ejercicios-html
+          fundamentos-html5-css3/ejercicios-css
+
+  xslt:
+    name: Transform XSLT exercises
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v7
+      - name: Install xsltproc
+        run: sudo apt-get update && sudo apt-get install -y --no-install-recommends xsltproc
+      - name: Transform exercises 5 to 16
+        run: bash .github/scripts/transform_xslt.sh
