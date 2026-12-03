@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<!--
+  Autor: JAPR · Fecha: 03/12/2026
+  Enunciado: maqueta una tarjeta de perfil centrada en la página:
+  - ancho máximo de 320 px, esquinas redondeadas (border-radius), sombra (box-shadow) y fondo blanco
+    sobre un fondo de página degradado (linear-gradient);
+  - avatar circular de 96 px hecho con un div con las iniciales (border-radius: 50%);
+  - nombre, puesto en mayúsculas pequeñas (font-variant o text-transform) y una descripción con
+    interlineado de 1.5;
+  - tres "pastillas" de habilidades (inline-block con padding y border-radius grande);
+  - dos botones: uno relleno y otro solo con borde, que cambian al pasar el ratón con una transición.
+  Usa unidades rem para tamaños de letra y espacios.
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tarjeta de perfil</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <article class="tarjeta">
+        <div class="avatar" aria-hidden="true">AG</div>
+        <h1 class="nombre">Alex García</h1>
+        <p class="puesto">Desarrollador DAM</p>
+        <p class="descripcion">Me gusta crear aplicaciones móviles y videojuegos pequeños con Unity.</p>
+        <ul class="pastillas">
+            <li>Java</li>
+            <li>C#</li>
+            <li>SQL</li>
+        </ul>
+        <div class="botones">
+            <a class="boton boton-relleno" href="#">Contactar</a>
+            <a class="boton boton-borde" href="#">Ver proyectos</a>
+        </div>
+    </article>
+</body>
+</html>

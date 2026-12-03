@@ -1,0 +1,107 @@
+/* Autor: JAPR · Fecha: 03/12/2026 · Tarjeta de perfil */
+
+* {
+    box-sizing: border-box;
+}
+
+/* Centramos la tarjeta en toda la ventana con flexbox */
+body {
+    margin: 0;
+    min-height: 100vh; /* vh: porcentaje del alto de la ventana */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: system-ui, sans-serif;
+    background: linear-gradient(135deg, #6366f1, #06b6d4);
+}
+
+.tarjeta {
+    max-width: 320px;
+    padding: 2rem 1.5rem; /* rem: relativo al tamaño de letra de la raíz (16 px normalmente) */
+    background-color: #fff;
+    border-radius: 1rem;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.25); /* desplazamiento x, y, difuminado y color */
+    text-align: center;
+}
+
+/* Un div cuadrado con border-radius al 50 % se convierte en un círculo */
+.avatar {
+    width: 96px;
+    height: 96px;
+    margin: 0 auto 1rem; /* auto a izquierda y derecha centra un bloque con ancho fijo */
+    border-radius: 50%;
+    display: grid;
+    place-items: center; /* Centra las iniciales en horizontal y vertical */
+    font-size: 2rem;
+    font-weight: bold;
+    color: #fff;
+    background-color: #6366f1;
+}
+
+.nombre {
+    margin: 0;
+    font-size: 1.5rem;
+}
+
+.puesto {
+    margin: 0.25rem 0 1rem;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    font-size: 0.8rem;
+    color: #6b7280;
+}
+
+.descripcion {
+    line-height: 1.5;
+    color: #374151;
+}
+
+/* Pastillas: elementos en línea pero con padding y bordes como un bloque */
+.pastillas {
+    padding: 0;
+    list-style: none;
+}
+
+.pastillas li {
+    display: inline-block;
+    margin: 0.25rem;
+    padding: 0.25rem 0.75rem;
+    border-radius: 999px; /* Un radio enorme redondea por completo los extremos */
+    background-color: #e0e7ff;
+    color: #3730a3;
+    font-size: 0.85rem;
+}
+
+.botones {
+    display: flex;
+    gap: 0.75rem; /* Separación entre los botones sin usar márgenes */
+    justify-content: center;
+    margin-top: 1rem;
+}
+
+.boton {
+    padding: 0.6rem 1rem;
+    border: 2px solid #6366f1;
+    border-radius: 0.5rem;
+    text-decoration: none;
+    font-weight: 600;
+    transition: background-color 0.2s, color 0.2s; /* Animamos el cambio de colores */
+}
+
+.boton-relleno {
+    background-color: #6366f1;
+    color: #fff;
+}
+
+.boton-relleno:hover {
+    background-color: #4338ca;
+}
+
+.boton-borde {
+    color: #6366f1;
+}
+
+.boton-borde:hover {
+    background-color: #6366f1;
+    color: #fff;
+}
