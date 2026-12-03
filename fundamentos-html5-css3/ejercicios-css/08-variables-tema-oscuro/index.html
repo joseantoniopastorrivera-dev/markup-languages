@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<!--
+  Autor: JAPR · Fecha: 03/12/2026
+  Enunciado: crea un tema de colores con variables CSS (custom properties):
+  - define en :root las variables de fondo, texto, color principal, borde y radio;
+  - usa solo variables (var(--nombre)) en el resto de reglas, nunca colores escritos a mano;
+  - con @media (prefers-color-scheme: dark) cambia los valores de las variables para el modo oscuro
+    del sistema, sin repetir ninguna regla;
+  - una clase .tema-verde sobre una sección redefine --principal solo dentro de ella (las variables
+    se heredan);
+  - usa un valor por defecto en var(--inexistente, #f00) y calc() con una variable para el espaciado.
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Variables y tema oscuro</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <main class="contenedor">
+        <h1>Panel del alumno</h1>
+        <p>Cambia tu sistema a modo oscuro y la página cambiará sola.</p>
+        <section class="tarjeta">
+            <h2>Tema principal</h2>
+            <p>Esta tarjeta usa el color principal azul.</p>
+            <button class="boton">Botón principal</button>
+        </section>
+        <section class="tarjeta tema-verde">
+            <h2>Sección con su propio tema</h2>
+            <p>Aquí <code>--principal</code> vale verde solo dentro de esta sección.</p>
+            <button class="boton">Botón verde</button>
+        </section>
+        <p class="aviso">Este texto usa una variable que no existe y su valor por defecto.</p>
+    </main>
+</body>
+</html>
