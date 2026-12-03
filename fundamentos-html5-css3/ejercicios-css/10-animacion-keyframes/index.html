@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<!--
+  Autor: JAPR · Fecha: 03/12/2026
+  Enunciado: crea tres animaciones con @keyframes, sin JavaScript:
+   1. un indicador de carga circular que gira sin parar (rotate de 0 a 360 grados, linear, infinite);
+   2. tres puntos que suben y bajan uno detrás de otro (la misma animación con animation-delay);
+   3. un aviso que entra desde arriba al cargar la página y se queda en su sitio
+      (animation-fill-mode: both) con varios pasos en porcentajes.
+  Explica en comentarios la diferencia entre transition (necesita un cambio de estado) y animation
+  (se ejecuta sola). Respeta prefers-reduced-motion.
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animaciones con keyframes</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <p class="aviso" role="status">Datos guardados correctamente</p>
+    <h1>Animaciones</h1>
+    <section class="fila">
+        <div class="cargando" role="img" aria-label="Cargando"></div>
+        <div class="puntos" role="img" aria-label="Escribiendo">
+            <span></span><span></span><span></span>
+        </div>
+    </section>
+</body>
+</html>

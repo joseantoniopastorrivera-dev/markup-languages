@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!--
+  Autor: JAPR · Fecha: 03/12/2026
+  Enunciado: da estilo a una tabla de clasificación de notas:
+  - filas alternas en dos colores con :nth-child(odd/even) y la fila bajo el ratón resaltada;
+  - cabecera fija al hacer scroll dentro de un contenedor con altura máxima (position: sticky en th);
+  - la primera columna alineada a la izquierda y las numéricas a la derecha con números de ancho fijo
+    (font-variant-numeric: tabular-nums);
+  - las tres primeras filas con un borde de color (:nth-child(-n+3));
+  - celdas con la nota suspensa en rojo usando un selector de atributo ([data-nota^="..."]);
+  - en pantallas estrechas, el contenedor permite scroll horizontal (overflow-x: auto).
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tabla de notas</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>Clasificación de la evaluación</h1>
+    <div class="contenedor-tabla">
+        <table class="notas">
+            <thead>
+                <tr><th scope="col">Alumno</th><th scope="col">PROG</th><th scope="col">BD</th><th scope="col">LMSGI</th><th scope="col">Media</th></tr>
+            </thead>
+            <tbody>
+                <tr><td>Zoe</td><td>10</td><td>9,5</td><td>9</td><td>9,50</td></tr>
+                <tr><td>Ana</td><td>8,5</td><td>9</td><td>10</td><td>9,17</td></tr>
+                <tr><td>Iker</td><td>8</td><td>7,5</td><td>9</td><td>8,17</td></tr>
+                <tr><td>Eva</td><td>7</td><td>8</td><td>6,5</td><td>7,17</td></tr>
+                <tr><td>Hugo</td><td>6</td><td>5</td><td>7</td><td>6,00</td></tr>
+                <tr><td>Sara</td><td>5</td><td data-nota="4,5">4,5</td><td>6</td><td>5,17</td></tr>
+                <tr><td>Luis</td><td data-nota="4">4</td><td>5,5</td><td data-nota="3,5">3,5</td><td>4,33</td></tr>
+                <tr><td>Pablo</td><td data-nota="3">3</td><td data-nota="2,5">2,5</td><td>5</td><td>3,50</td></tr>
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

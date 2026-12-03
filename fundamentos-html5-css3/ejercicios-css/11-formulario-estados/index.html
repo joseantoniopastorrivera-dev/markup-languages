@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<!--
+  Autor: JAPR · Fecha: 03/12/2026
+  Enunciado: da estilo a un formulario de contacto usando las pseudoclases de estado, sin JavaScript:
+  - :focus en los campos con un contorno de color;
+  - :user-invalid y :user-valid para marcar en rojo o en verde los campos solo después de que el
+    usuario haya escrito en ellos (con :invalid saldrían en rojo nada más cargar);
+  - :required con un asterisco en su etiqueta (usa el selector :has() en el párrafo);
+  - :placeholder-shown para atenuar los campos vacíos;
+  - :disabled y :checked en una casilla personalizada con appearance: none;
+  - un mensaje de ayuda que solo aparece cuando el campo es incorrecto (combinador ~).
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario con estados</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <form class="formulario" action="/contacto" method="post">
+        <h1>Contacto</h1>
+        <p class="campo">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" required minlength="2" placeholder="Tu nombre">
+            <span class="ayuda">Escribe al menos 2 letras.</span>
+        </p>
+        <p class="campo">
+            <label for="correo">Correo</label>
+            <input id="correo" name="correo" type="email" required placeholder="tu@correo.es">
+            <span class="ayuda">Revisa el formato del correo.</span>
+        </p>
+        <p class="campo">
+            <label for="web">Web (opcional)</label>
+            <input id="web" name="web" type="url" placeholder="https://...">
+            <span class="ayuda">La dirección debe empezar por http:// o https://.</span>
+        </p>
+        <p class="casilla">
+            <input id="boletin" name="boletin" type="checkbox">
+            <label for="boletin">Quiero recibir el boletín</label>
+        </p>
+        <p class="casilla">
+            <input id="premium" name="premium" type="checkbox" disabled>
+            <label for="premium">Cuenta premium (no disponible)</label>
+        </p>
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>

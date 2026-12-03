@@ -1,0 +1,92 @@
+/* Autor: JAPR · Fecha: 03/12/2026 · Transiciones en botones */
+
+body {
+    font-family: system-ui, sans-serif;
+    padding: 2rem;
+}
+
+.botonera {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
+}
+
+.boton {
+    position: relative; /* Referencia para el ::after del subrayado */
+    padding: 0.8rem 1.4rem;
+    border: 2px solid #7c3aed;
+    border-radius: 0.5rem;
+    background-color: #fff;
+    color: #7c3aed;
+    font-size: 1rem;
+    font-weight: 600;
+    cursor: pointer;
+    /* transition: propiedad, duración y curva. Se escribe en el estado normal para que anime al entrar y al salir */
+    transition: background-color 0.3s ease, color 0.3s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* Contorno visible al llegar con el tabulador (no al hacer clic con el ratón) */
+.boton:focus-visible {
+    outline: 3px solid #f59e0b;
+    outline-offset: 3px;
+}
+
+/* 1. Color */
+.color:hover {
+    background-color: #7c3aed;
+    color: #fff;
+}
+
+/* 2. Elevar: translateY negativo sube el botón */
+.elevar:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 16px rgba(124, 58, 237, 0.35);
+}
+
+/* 3. Subrayado: una línea de ancho 0 (scaleX(0)) que pasa a ancho completo */
+.subrayado::after {
+    content: "";
+    position: absolute;
+    left: 10%;
+    bottom: 6px;
+    width: 80%;
+    height: 2px;
+    background-color: #7c3aed;
+    transform: scaleX(0);
+    transform-origin: left; /* Crece desde la izquierda */
+    transition: transform 0.3s ease;
+}
+
+.subrayado:hover::after {
+    transform: scaleX(1);
+}
+
+/* 4. Crecer con una curva que se pasa un poco y vuelve (efecto rebote) */
+.crecer {
+    transition: transform 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+}
+
+.crecer:hover {
+    transform: scale(1.1);
+}
+
+/* 5. Relleno: el fondo mide el doble y mitad blanco, mitad morado; movemos su posición */
+.relleno {
+    background: linear-gradient(to right, #7c3aed 50%, #fff 50%);
+    background-size: 200% 100%;
+    background-position: right;
+    transition: background-position 0.4s ease, color 0.4s ease;
+}
+
+.relleno:hover {
+    background-position: left;
+    color: #fff;
+}
+
+/* Accesibilidad: si el usuario pide menos movimiento, quitamos las animaciones */
+@media (prefers-reduced-motion: reduce) {
+    .boton,
+    .subrayado::after {
+        transition: none;
+    }
+}
