@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<!--
+  Autor: JAPR · Fecha: 03/12/2026
+  Enunciado: crea una botonera con cinco efectos al pasar el ratón, todos con transition:
+   1. cambio de color de fondo;
+   2. el botón "sube" 3 px y su sombra crece (transform: translateY y box-shadow);
+   3. un subrayado que crece de izquierda a derecha con ::after y transform: scaleX;
+   4. el botón se agranda un 10 % (scale) con una curva de aceleración propia (cubic-bezier);
+   5. un relleno que entra desde la izquierda con un degradado y background-position.
+  Todos deben tener también estilo :focus-visible para el teclado, y con
+  @media (prefers-reduced-motion: reduce) se quitan las transiciones.
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transiciones en botones</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>Pasa el ratón por los botones</h1>
+    <div class="botonera">
+        <button class="boton color">1. Color</button>
+        <button class="boton elevar">2. Elevar</button>
+        <button class="boton subrayado">3. Subrayado</button>
+        <button class="boton crecer">4. Crecer</button>
+        <button class="boton relleno">5. Relleno</button>
+    </div>
+</body>
+</html>
