@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<!--
+  Autor: JAPR · Fecha: 03/12/2026
+  Enunciado: con el HTML que se da (sin cambiarlo), escribe en estilos.css una regla para cada caso
+  usando el selector indicado:
+   1. todos los párrafos en gris (selector de tipo);
+   2. el párrafo .destacado en azul (clase) y el #aviso en rojo (id);
+   3. los enlaces que van a otra web (a[href^="http"]) con una flecha detrás (::after);
+   4. solo los li hijos directos de .menu (>) y el primer li en negrita (:first-child);
+   5. el párrafo justo después de cada h2 en cursiva (+);
+   6. los li pares de .lista con fondo (:nth-child(even)) y los enlaces al pasar el ratón (:hover).
+  Después explica en un comentario por qué el #aviso sale rojo aunque también tenga la clase .destacado
+  (especificidad: id 1-0-0 > clase 0-1-0 > tipo 0-0-1).
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Selectores y especificidad</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>Selectores CSS</h1>
+    <h2>Párrafos</h2>
+    <p>Este párrafo va justo después del h2.</p>
+    <p class="destacado">Párrafo destacado.</p>
+    <p id="aviso" class="destacado">Aviso: tiene id y clase a la vez.</p>
+
+    <h2 id="interno">Enlaces</h2>
+    <p><a href="#interno">Enlace interno</a> y <a href="https://developer.mozilla.org">enlace externo</a>.</p>
+
+    <h2>Listas</h2>
+    <ul class="menu">
+        <li>Inicio</li>
+        <li>Cursos
+            <ul>
+                <li>Este li es nieto de .menu, no hijo</li>
+            </ul>
+        </li>
+        <li>Contacto</li>
+    </ul>
+    <ol class="lista">
+        <li>Uno</li><li>Dos</li><li>Tres</li><li>Cuatro</li><li>Cinco</li>
+    </ol>
+</body>
+</html>

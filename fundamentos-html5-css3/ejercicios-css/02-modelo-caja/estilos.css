@@ -1,0 +1,46 @@
+/* Autor: JAPR · Fecha: 03/12/2026 · Modelo de caja */
+
+/* Regla universal habitual: con border-box, el width que escribimos es el ancho real de la caja
+   (contenido + padding + borde). Así las cuentas de un diseño son mucho más fáciles */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: system-ui, sans-serif;
+}
+
+/* Las tres capas: contenido (width), relleno (padding), borde (border) y margen (margin, fuera) */
+.caja {
+    width: 200px;
+    padding: 20px;
+    border: 5px solid #1d4ed8;
+    margin: 10px;
+    background-color: #dbeafe;
+}
+
+/* Volvemos al valor por defecto solo en esta caja para ver la diferencia */
+.caja-contenido {
+    box-sizing: content-box; /* Ancho real = 200 + 40 de padding + 10 de borde = 250 px */
+}
+
+.caja-borde {
+    box-sizing: border-box;  /* Ancho real = 200 px; el contenido se queda en 150 px */
+}
+
+/* Colapso de márgenes: entre dos bloques, los márgenes verticales no se suman, gana el mayor */
+.caja-margen {
+    background-color: #fef3c7;
+    padding: 10px;
+    outline: 2px dashed #b45309; /* outline se dibuja por fuera y no ocupa espacio */
+}
+
+.arriba {
+    margin-bottom: 30px;
+}
+
+.abajo {
+    margin-top: 20px;
+}

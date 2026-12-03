@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<!--
+  Autor: JAPR · Fecha: 03/12/2026
+  Enunciado: practica los cinco valores de position en una misma página:
+  - static: el valor por defecto (un párrafo normal);
+  - relative: una caja desplazada 20 px que sigue ocupando su hueco original;
+  - absolute: una etiqueta "Nuevo" en la esquina superior derecha de una tarjeta (la tarjeta lleva
+    position: relative para ser su referencia);
+  - fixed: un botón "Subir" siempre visible abajo a la derecha;
+  - sticky: una cabecera que se queda pegada arriba al hacer scroll.
+  Usa z-index para que la cabecera sticky pase por encima de la tarjeta.
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Posicionamiento</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body id="arriba">
+    <header class="pegajosa">Cabecera sticky: se queda arriba al bajar</header>
+
+    <main>
+        <p>Este párrafo es <code>static</code>: va donde le toca en el flujo normal.</p>
+
+        <div class="relativa">Caja <code>relative</code>, desplazada 20 px</div>
+        <p>Este párrafo no se mueve: el hueco de la caja de arriba se respeta.</p>
+
+        <article class="tarjeta">
+            <span class="etiqueta">Nuevo</span>
+            <h2>Curso de CSS</h2>
+            <p>La etiqueta está colocada con <code>absolute</code> respecto a esta tarjeta.</p>
+        </article>
+
+        <!-- Texto de relleno para poder hacer scroll -->
+        <p class="relleno">Baja para ver la cabecera pegada y el botón fijo.</p>
+    </main>
+
+    <a class="subir" href="#arriba">↑ Subir</a>
+</body>
+</html>

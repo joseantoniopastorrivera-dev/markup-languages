@@ -1,0 +1,63 @@
+/* Autor: JAPR · Fecha: 03/12/2026 · Galería con Grid */
+
+body {
+    margin: 1rem;
+    font-family: system-ui, sans-serif;
+}
+
+/* auto-fill crea tantas columnas como quepan; minmax hace que midan al menos 150 px y crezcan (1fr) */
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 0.75rem;
+}
+
+.foto {
+    aspect-ratio: 1; /* Alto igual al ancho: siempre cuadradas */
+    display: grid;
+    place-items: center;
+    border-radius: 0.5rem;
+    color: #fff;
+    font-weight: bold;
+    background-color: #0ea5e9;
+}
+
+/* Colores alternos para distinguir las fotos */
+.foto:nth-child(3n) {
+    background-color: #8b5cf6;
+}
+
+.foto:nth-child(3n + 1) {
+    background-color: #10b981;
+}
+
+/* La destacada ocupa dos columnas y dos filas */
+.grande {
+    grid-column: span 2;
+    grid-row: span 2;
+    background-color: #f59e0b;
+}
+
+/* Esqueleto: cada nombre entre comillas es una fila; repetir un nombre lo extiende */
+.pagina {
+    display: grid;
+    grid-template-columns: 200px 1fr;
+    grid-template-rows: auto 300px auto;
+    grid-template-areas:
+        "cabecera cabecera"
+        "lateral  contenido"
+        "pie      pie";
+    gap: 0.5rem;
+}
+
+.zona {
+    padding: 1rem;
+    border-radius: 0.5rem;
+    background-color: #e2e8f0;
+}
+
+/* grid-area coloca cada elemento en el área con ese nombre */
+.cabecera { grid-area: cabecera; }
+.lateral { grid-area: lateral; }
+.contenido { grid-area: contenido; background-color: #f1f5f9; }
+.pie { grid-area: pie; }

@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<!--
+  Autor: JAPR · Fecha: 03/12/2026
+  Enunciado: maqueta con CSS Grid una galería y el esqueleto de una página:
+  - galería con columnas automáticas: repeat(auto-fill, minmax(150px, 1fr)), que ajusta el número
+    de columnas al ancho de la ventana sin media queries;
+  - una foto destacada que ocupa dos columnas y dos filas (grid-column / grid-row con span);
+  - debajo, una página con grid-template-areas (cabecera, lateral, contenido y pie), con el lateral
+    de 200 px y el contenido flexible.
+  Las "fotos" son div de colores con aspect-ratio: 1 para que sean cuadradas.
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Galería con Grid</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <h1>Galería</h1>
+    <section class="galeria" aria-label="Fotos">
+        <div class="foto grande">1 · destacada</div>
+        <div class="foto">2</div>
+        <div class="foto">3</div>
+        <div class="foto">4</div>
+        <div class="foto">5</div>
+        <div class="foto">6</div>
+        <div class="foto">7</div>
+        <div class="foto">8</div>
+    </section>
+
+    <h1>Esqueleto de página</h1>
+    <div class="pagina">
+        <header class="zona cabecera">Cabecera</header>
+        <aside class="zona lateral">Lateral</aside>
+        <main class="zona contenido">Contenido</main>
+        <footer class="zona pie">Pie</footer>
+    </div>
+</body>
+</html>

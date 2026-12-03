@@ -1,0 +1,90 @@
+/* Autor: JAPR · Fecha: 03/12/2026 · Menú con flexbox */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+    background-color: #f8fafc;
+}
+
+/* Contenedor flex: sus hijos directos (logo y nav) se colocan en fila */
+.barra {
+    display: flex;
+    align-items: center; /* Centrados en vertical */
+    gap: 2rem;
+    padding: 0.75rem 1.5rem;
+    background-color: #0f172a;
+}
+
+.logo {
+    color: #fff;
+    font-size: 1.4rem;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.logo span {
+    color: #38bdf8;
+}
+
+/* flex: 1 hace que la navegación crezca hasta ocupar todo el espacio libre de la barra */
+nav {
+    flex: 1;
+}
+
+/* La lista de enlaces también es un contenedor flex */
+.enlaces {
+    display: flex;
+    align-items: center;
+    gap: 1.25rem;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.enlaces a {
+    color: #cbd5e1;
+    text-decoration: none;
+}
+
+.enlaces a:hover {
+    color: #fff;
+}
+
+/* margin-left: auto se come todo el espacio libre y empuja este elemento a la derecha */
+.acceder {
+    margin-left: auto;
+}
+
+.acceder a {
+    padding: 0.4rem 0.9rem;
+    border-radius: 0.4rem;
+    background-color: #38bdf8;
+    color: #0f172a;
+    font-weight: 600;
+}
+
+/* Fila de tarjetas que se reparten el espacio y bajan de línea si no caben */
+.tarjetas {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    padding: 1.5rem;
+}
+
+.tarjeta {
+    flex: 1 1 220px; /* Crece (1), encoge (1) y parte de 220 px: por debajo de eso, baja de línea */
+    padding: 1rem;
+    border-radius: 0.75rem;
+    background-color: #fff;
+    box-shadow: 0 2px 8px rgba(15, 23, 42, 0.1);
+}
+
+/* order cambia el orden visual sin tocar el HTML (por defecto todos tienen order: 0) */
+.destacada {
+    order: -1;
+    border: 2px solid #38bdf8;
+}

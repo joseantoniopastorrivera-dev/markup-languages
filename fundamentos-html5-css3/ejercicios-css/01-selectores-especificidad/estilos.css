@@ -1,0 +1,46 @@
+/* Autor: JAPR · Fecha: 03/12/2026 · Selectores y especificidad */
+
+/* 1. Selector de tipo: todos los párrafos (especificidad 0-0-1) */
+p {
+    color: #555;
+}
+
+/* 2. Clase (0-1-0) e id (1-0-0) */
+.destacado {
+    color: #1d4ed8;
+}
+
+#aviso {
+    color: #dc2626;
+    /* El #aviso también tiene la clase .destacado, pero sale rojo porque un id (1-0-0) pesa más que
+       una clase (0-1-0), da igual el orden en que estén las reglas en el fichero */
+}
+
+/* 3. Selector de atributo: href que empieza (^=) por "http"; ::after añade contenido detrás */
+a[href^="http"]::after {
+    content: " ↗";
+}
+
+/* 4. Combinador de hijo (>): solo los li hijos directos de .menu, no los nietos */
+.menu > li {
+    list-style: square;
+}
+
+.menu > li:first-child {
+    font-weight: bold;
+}
+
+/* 5. Combinador de hermano adyacente (+): el p que va justo después de un h2 */
+h2 + p {
+    font-style: italic;
+}
+
+/* 6. Pseudoclases estructurales y de estado */
+.lista li:nth-child(even) {
+    background-color: #e5e7eb;
+}
+
+a:hover {
+    color: #059669;
+    text-decoration: none;
+}
