@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<!--
+  Autor: JAPR · Fecha: 03/12/2026
+  Enunciado: escribe un currículum en HTML semántico pensado también para imprimir:
+  - cabecera con nombre (h1), puesto buscado y datos de contacto en <address>;
+  - secciones de perfil, experiencia, formación, habilidades e idiomas, cada una con su h2;
+  - experiencia y formación como listas de article con fechas en <time> (de inicio y de fin);
+  - habilidades con <meter> para el nivel (0 a 10) y su etiqueta;
+  - idiomas en una tabla pequeña;
+  - metadatos en el head: description, author y una media query de impresión que oculte el enlace
+    "Imprimir" (atributo media en un <style>).
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Currículum de un técnico superior en DAM">
+    <meta name="author" content="JAPR">
+    <title>Currículum · Desarrollador DAM</title>
+    <!-- Este estilo solo se aplica al imprimir -->
+    <style media="print">
+        .no-imprimir { display: none; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Alex García López</h1>
+        <p>Desarrollador de aplicaciones multiplataforma junior</p>
+        <address>
+            <a href="mailto:alex@correo.example">alex@correo.example</a> ·
+            <a href="tel:+34600000000">600 000 000</a> · Alcalá de Henares
+        </address>
+        <p class="no-imprimir"><a href="javascript:print()">Imprimir</a></p>
+    </header>
+
+    <main>
+        <section>
+            <h2>Perfil</h2>
+            <p>Técnico en formación con interés por el desarrollo móvil y los videojuegos.</p>
+        </section>
+
+        <section>
+            <h2>Experiencia</h2>
+            <article>
+                <h3>Prácticas de desarrollo · Empresa Ejemplo S.L.</h3>
+                <p><time datetime="2027-03">marzo 2027</time> – <time datetime="2027-06">junio 2027</time></p>
+                <ul>
+                    <li>Mantenimiento de una aplicación Android.</li>
+                    <li>Pruebas unitarias con JUnit.</li>
+                </ul>
+            </article>
+        </section>
+
+        <section>
+            <h2>Formación</h2>
+            <article>
+                <h3><abbr title="Desarrollo de Aplicaciones Multiplataforma">DAM</abbr> · IES Isidra de Guzmán</h3>
+                <p><time datetime="2025-09">2025</time> – <time datetime="2027-06">2027</time></p>
+            </article>
+        </section>
+
+        <section>
+            <h2>Habilidades</h2>
+            <!-- meter representa un valor dentro de un rango conocido -->
+            <p><label for="java">Java</label> <meter id="java" min="0" max="10" value="8">8 de 10</meter></p>
+            <p><label for="python">Python</label> <meter id="python" min="0" max="10" value="7">7 de 10</meter></p>
+            <p><label for="sql">SQL</label> <meter id="sql" min="0" max="10" value="6">6 de 10</meter></p>
+        </section>
+
+        <section>
+            <h2>Idiomas</h2>
+            <table>
+                <thead>
+                    <tr><th scope="col">Idioma</th><th scope="col">Nivel</th></tr>
+                </thead>
+                <tbody>
+                    <tr><td>Español</td><td>Nativo</td></tr>
+                    <tr><td>Inglés</td><td>B2</td></tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+</body>
+</html>
