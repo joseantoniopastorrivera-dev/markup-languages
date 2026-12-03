@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<!--
+  Autor: JAPR · Fecha: 03/12/2026
+  Enunciado: crea con flexbox la barra de navegación de una web:
+  - logo y enlaces en la misma línea, centrados en vertical (align-items: center) y separados con gap;
+  - la navegación ocupa todo el espacio que deja el logo (flex: 1);
+  - el último enlace ("Acceder") empujado al extremo derecho con margin-left: auto y con aspecto de botón;
+  - debajo, una fila de tres tarjetas que se reparten el ancho (flex: 1) y que pasan a ocupar cada
+    una toda la fila cuando no caben (flex-wrap y flex-basis);
+  - una tarjeta que se ordena la primera visualmente con order sin moverla en el HTML.
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menú con flexbox</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <header class="barra">
+        <a class="logo" href="#">DAM<span>lab</span></a>
+        <nav>
+            <ul class="enlaces">
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Cursos</a></li>
+                <li><a href="#">Blog</a></li>
+                <li class="acceder"><a href="#">Acceder</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="tarjetas">
+        <section class="tarjeta"><h2>Java</h2><p>Programación orientada a objetos.</p></section>
+        <section class="tarjeta"><h2>Python</h2><p>Scripts y bases de datos.</p></section>
+        <section class="tarjeta destacada"><h2>Novedad: C#</h2><p>Esta tarjeta va la última en el HTML pero se ve la primera.</p></section>
+    </main>
+</body>
+</html>
