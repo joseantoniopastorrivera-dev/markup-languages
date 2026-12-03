@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="ejercicio6.xsl"?>
+<!-- Datos del ejercicio 6: catálogo de una tienda de videojuegos -->
+<catalogo>
+    <juego plataforma="PC"><titulo>Stardew Valley</titulo><precio>13.99</precio><anio>2016</anio></juego>
+    <juego plataforma="Switch"><titulo>Celeste</titulo><precio>19.99</precio><anio>2018</anio></juego>
+    <juego plataforma="PC"><titulo>Hades</titulo><precio>24.50</precio><anio>2020</anio></juego>
+    <juego plataforma="PS5"><titulo>Astro Bot</titulo><precio>59.99</precio><anio>2024</anio></juego>
+    <juego plataforma="Switch"><titulo>Hollow Knight</titulo><precio>14.99</precio><anio>2017</anio></juego>
+    <juego plataforma="PC"><titulo>Balatro</titulo><precio>9</precio><anio>2024</anio></juego>
+</catalogo>

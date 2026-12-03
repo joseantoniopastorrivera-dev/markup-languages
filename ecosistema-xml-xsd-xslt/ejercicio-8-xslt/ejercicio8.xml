@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="ejercicio8.xsl"?>
+<!-- Datos del ejercicio 8: videoteca -->
+<videoteca>
+    <pelicula genero="ciencia-ficcion" anio="2014"><titulo>Interstellar</titulo><duracion>169</duracion><nota>8.7</nota></pelicula>
+    <pelicula genero="animacion" anio="2001"><titulo>El viaje de Chihiro</titulo><duracion>125</duracion><nota>8.6</nota></pelicula>
+    <pelicula genero="ciencia-ficcion" anio="1999"><titulo>Matrix</titulo><duracion>136</duracion><nota>8.7</nota></pelicula>
+    <pelicula genero="drama" anio="2019"><titulo>Parásitos</titulo><duracion>132</duracion><nota>8.5</nota></pelicula>
+    <pelicula genero="animacion" anio="2018"><titulo>Spider-Man: Un nuevo universo</titulo><duracion>117</duracion><nota>8.4</nota></pelicula>
+    <pelicula genero="ciencia-ficcion" anio="2021"><titulo>Dune</titulo><duracion>155</duracion><nota>8.0</nota></pelicula>
+</videoteca>

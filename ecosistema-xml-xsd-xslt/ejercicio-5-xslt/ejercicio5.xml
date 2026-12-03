@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="ejercicio5.xsl"?>
+<!-- Datos del ejercicio 5: alumnos de una clase -->
+<clase grupo="1º DAM" curso="2026-27">
+    <alumno>
+        <nombre>Ana</nombre>
+        <apellidos>García López</apellidos>
+        <email>ana.garcia@instituto.es</email>
+        <nota>8.5</nota>
+    </alumno>
+    <alumno>
+        <nombre>Luis</nombre>
+        <apellidos>Martín Ruiz</apellidos>
+        <email>luis.martin@instituto.es</email>
+        <nota>4.25</nota>
+    </alumno>
+    <alumno>
+        <nombre>Sara</nombre>
+        <apellidos>Pérez Gil</apellidos>
+        <email>sara.perez@instituto.es</email>
+        <nota>9.75</nota>
+    </alumno>
+    <alumno>
+        <nombre>Hugo</nombre>
+        <apellidos>Sanz Mora</apellidos>
+        <email>hugo.sanz@instituto.es</email>
+        <nota>6</nota>
+    </alumno>
+</clase>
