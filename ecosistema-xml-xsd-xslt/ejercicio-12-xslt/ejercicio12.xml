@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="ejercicio12.xsl"?>
+<!-- Datos del ejercicio 12: líneas de un pedido -->
+<pedido numero="2026-0417" iva="21">
+    <linea><articulo>Cuaderno A4</articulo><precio>2.50</precio><cantidad>4</cantidad></linea>
+    <linea><articulo>Bolígrafo azul</articulo><precio>0.85</precio><cantidad>10</cantidad></linea>
+    <linea><articulo>Mochila</articulo><precio>34.90</precio><cantidad>1</cantidad></linea>
+    <linea><articulo>Calculadora científica</articulo><precio>18.75</precio><cantidad>2</cantidad></linea>
+</pedido>
