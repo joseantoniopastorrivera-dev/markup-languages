@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="ejercicio10.xsl"?>
+<!-- Datos del ejercicio 10: un artículo con elementos mezclados con el texto -->
+<articulo>
+    <titulo>Introducción a XSLT</titulo>
+    <autor>JAPR</autor>
+    <parrafo>XSLT transforma un documento <termino>XML</termino> en otro documento, por ejemplo en <termino>HTML</termino>.</parrafo>
+    <parrafo>Las plantillas se aplican con <codigo>xsl:apply-templates</codigo> y cada una indica a qué nodos se aplica con <codigo>match</codigo>.</parrafo>
+    <nota>Este artículo es un ejemplo para el ejercicio 10.</nota>
+    <parrafo>Si un nodo no tiene plantilla propia, se usa la plantilla por defecto, que <enfasis>copia su texto</enfasis>.</parrafo>
+</articulo>
