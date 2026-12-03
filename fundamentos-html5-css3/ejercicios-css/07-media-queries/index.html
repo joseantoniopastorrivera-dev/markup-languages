@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<!--
+  Autor: JAPR · Fecha: 03/12/2026
+  Enunciado: maqueta la portada de un blog siguiendo el enfoque "mobile first" (primero el móvil y
+  luego media queries con min-width):
+  - en móvil: una sola columna, menú en vertical y la imagen de cabecera oculta;
+  - desde 600 px: menú en horizontal y artículos en dos columnas;
+  - desde 960 px: tres columnas, una barra lateral a la derecha y un ancho máximo centrado de 1100 px;
+  - con orientación horizontal y poca altura (orientation: landscape y max-height) la cabecera se reduce;
+  - al imprimir (@media print) se ocultan el menú y la barra lateral.
+  Muestra en la esquina un texto que diga qué punto de ruptura se está aplicando.
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <!-- Sin esta línea, el móvil simula una pantalla de escritorio y las media queries no funcionan bien -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog adaptable</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+    <p class="indicador" aria-hidden="true"></p>
+    <header class="cabecera">
+        <div class="banner" aria-hidden="true"></div>
+        <h1>Blog de DAM</h1>
+        <nav>
+            <ul class="menu">
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#">Java</a></li>
+                <li><a href="#">Python</a></li>
+                <li><a href="#">Web</a></li>
+            </ul>
+        </nav>
+    </header>
+    <div class="contenedor">
+        <main class="articulos">
+            <article><h2>Streams en Java</h2><p>Filtra y transforma colecciones sin bucles.</p></article>
+            <article><h2>Decoradores en Python</h2><p>Funciones que envuelven a otras funciones.</p></article>
+            <article><h2>Grid en 5 minutos</h2><p>Columnas automáticas con auto-fill y minmax.</p></article>
+            <article><h2>Git sin miedo</h2><p>Ramas, pull requests y cómo deshacer cambios.</p></article>
+        </main>
+        <aside class="lateral">
+            <h2>Lo más leído</h2>
+            <ol><li>Git sin miedo</li><li>Streams en Java</li></ol>
+        </aside>
+    </div>
+</body>
+</html>

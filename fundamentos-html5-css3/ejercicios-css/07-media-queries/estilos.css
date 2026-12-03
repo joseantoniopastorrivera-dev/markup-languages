@@ -1,0 +1,127 @@
+/* Autor: JAPR · Fecha: 03/12/2026 · Media queries (mobile first) */
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: system-ui, sans-serif;
+}
+
+/* ===== ESTILOS BASE: MÓVIL ===== */
+.indicador {
+    position: fixed;
+    right: 0.5rem;
+    bottom: 0.5rem;
+    margin: 0;
+    padding: 0.25rem 0.5rem;
+    border-radius: 0.25rem;
+    background-color: #111827;
+    color: #fff;
+    font-size: 0.75rem;
+}
+
+.indicador::after {
+    content: "Móvil (< 600 px)"; /* El texto lo pone el CSS y cambia en cada media query */
+}
+
+.cabecera {
+    padding: 1rem;
+    background-color: #1e3a8a;
+    color: #fff;
+}
+
+.banner {
+    display: none; /* En móvil no mostramos la imagen de cabecera */
+    height: 120px;
+    margin-bottom: 1rem;
+    border-radius: 0.5rem;
+    background: linear-gradient(90deg, #3b82f6, #a855f7);
+}
+
+.menu {
+    display: flex;
+    flex-direction: column; /* Menú en vertical */
+    gap: 0.5rem;
+    padding: 0;
+    list-style: none;
+}
+
+.menu a {
+    color: #fff;
+}
+
+.contenedor {
+    padding: 1rem;
+}
+
+.articulos {
+    display: grid;
+    gap: 1rem; /* Una sola columna por defecto */
+}
+
+.articulos article,
+.lateral {
+    padding: 1rem;
+    border: 1px solid #e5e7eb;
+    border-radius: 0.5rem;
+}
+
+/* ===== TABLETA: desde 600 px ===== */
+@media (min-width: 600px) {
+    .indicador::after {
+        content: "Tableta (600-959 px)";
+    }
+
+    .menu {
+        flex-direction: row;
+    }
+
+    .articulos {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .banner {
+        display: block;
+    }
+}
+
+/* ===== ESCRITORIO: desde 960 px ===== */
+@media (min-width: 960px) {
+    .indicador::after {
+        content: "Escritorio (≥ 960 px)";
+    }
+
+    .contenedor {
+        display: grid;
+        grid-template-columns: 1fr 250px; /* Contenido y barra lateral */
+        gap: 1rem;
+        max-width: 1100px;
+        margin: 0 auto;
+    }
+
+    .articulos {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
+
+/* ===== MÓVIL EN HORIZONTAL: poca altura ===== */
+@media (orientation: landscape) and (max-height: 500px) {
+    .cabecera {
+        padding: 0.25rem 1rem;
+    }
+
+    .banner {
+        display: none;
+    }
+}
+
+/* ===== IMPRESIÓN ===== */
+@media print {
+    nav,
+    .lateral,
+    .indicador {
+        display: none;
+    }
+}
