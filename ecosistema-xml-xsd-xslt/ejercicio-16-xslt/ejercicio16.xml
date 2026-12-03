@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/xsl" href="ejercicio16.xsl"?>
+<!-- Datos del ejercicio 16: contactos escritos a mano, con espacios de más -->
+<agenda>
+    <contacto><nombre>  ana   garcía  </nombre><email>ana.garcia@instituto.es</email><telefono>600-111-222</telefono></contacto>
+    <contacto><nombre>Luis Martín</nombre><email>luis@gmail.com</email><telefono>600 333 444</telefono></contacto>
+    <contacto><nombre>sara pérez</nombre><email>sara.perez@instituto.es</email><telefono>600111555</telefono></contacto>
+</agenda>
