@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<!--
+  Autor: JAPR · Fecha: 03/12/2026
+  Enunciado: crea el formulario de registro de una plataforma de cursos usando solo la validación de
+  HTML5 (sin JavaScript):
+  - nombre obligatorio de 2 a 40 caracteres;
+  - correo (type="email") obligatorio;
+  - usuario con pattern: de 4 a 12 letras minúsculas, números o guion bajo, con un title que lo explique;
+  - contraseña de al menos 8 caracteres con autocomplete="new-password";
+  - fecha de nacimiento con un máximo (max) para tener al menos 16 años en 2026;
+  - teléfono opcional con pattern de 9 cifras;
+  - un select con optgroup para elegir el ciclo, y una casilla obligatoria de aceptación;
+  - cada campo con su label asociado (for/id) y los grupos dentro de fieldset con legend.
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro</title>
+</head>
+<body>
+    <h1>Crea tu cuenta</h1>
+
+    <!-- action y method: adónde y cómo se enviarían los datos -->
+    <form action="/registro" method="post">
+        <fieldset>
+            <legend>Datos personales</legend>
+            <p>
+                <label for="nombre">Nombre completo</label>
+                <input type="text" id="nombre" name="nombre" required minlength="2" maxlength="40" autocomplete="name">
+            </p>
+            <p>
+                <label for="nacimiento">Fecha de nacimiento</label>
+                <!-- max: nadie nacido después del 3/12/2010 tendrá 16 años el 3/12/2026 -->
+                <input type="date" id="nacimiento" name="nacimiento" max="2010-12-03" required>
+            </p>
+            <p>
+                <label for="telefono">Teléfono (opcional)</label>
+                <input type="tel" id="telefono" name="telefono" pattern="[0-9]{9}" title="9 cifras sin espacios" autocomplete="tel">
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Datos de acceso</legend>
+            <p>
+                <label for="correo">Correo electrónico</label>
+                <input type="email" id="correo" name="correo" required autocomplete="email">
+            </p>
+            <p>
+                <label for="usuario">Usuario</label>
+                <!-- pattern es una expresión regular que debe cumplir todo el texto -->
+                <input type="text" id="usuario" name="usuario" required pattern="[a-z0-9_]{4,12}"
+                       title="De 4 a 12 caracteres: minúsculas, números o guion bajo" autocomplete="username">
+            </p>
+            <p>
+                <label for="clave">Contraseña</label>
+                <input type="password" id="clave" name="clave" required minlength="8" autocomplete="new-password">
+            </p>
+        </fieldset>
+
+        <fieldset>
+            <legend>Formación</legend>
+            <p>
+                <label for="ciclo">Ciclo que te interesa</label>
+                <select id="ciclo" name="ciclo" required>
+                    <option value="">Elige uno…</option>
+                    <!-- optgroup agrupa opciones con un título no seleccionable -->
+                    <optgroup label="Grado superior">
+                        <option value="dam">DAM</option>
+                        <option value="daw">DAW</option>
+                        <option value="asir">ASIR</option>
+                    </optgroup>
+                    <optgroup label="Grado medio">
+                        <option value="smr">SMR</option>
+                    </optgroup>
+                </select>
+            </p>
+            <p>
+                <input type="checkbox" id="acepto" name="acepto" required>
+                <label for="acepto">Acepto las condiciones de uso</label>
+            </p>
+        </fieldset>
+
+        <p>
+            <button type="submit">Registrarme</button>
+            <button type="reset">Borrar</button>
+        </p>
+    </form>
+</body>
+</html>

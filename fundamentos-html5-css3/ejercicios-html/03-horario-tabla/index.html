@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<!--
+  Autor: JAPR · Fecha: 03/12/2026
+  Enunciado: crea el horario semanal de 1º DAM con una tabla accesible:
+  - título de la tabla con <caption>;
+  - cabecera (thead) con los días y celdas th con scope="col"; la primera columna son las horas,
+    con th scope="row";
+  - usa rowspan para las asignaturas de dos horas seguidas y colspan para el recreo, que ocupa
+    toda la fila;
+  - agrupa las columnas con <colgroup> para poder destacar el viernes;
+  - un pie (tfoot) con el total de horas semanales.
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horario 1º DAM</title>
+    <style>
+        /* Lo mínimo para ver las celdas; el ejercicio es de HTML */
+        table, th, td { border: 1px solid #555; border-collapse: collapse; padding: 6px 10px; text-align: center; }
+        .viernes { background: #eef6ff; }
+        .recreo { background: #f3f3f3; font-style: italic; }
+    </style>
+</head>
+<body>
+    <table>
+        <caption>Horario de 1º DAM · curso 2026-27</caption>
+        <!-- colgroup: la primera columna son las horas y las cinco siguientes los días -->
+        <colgroup>
+            <col>
+            <col span="4">
+            <col class="viernes">
+        </colgroup>
+        <thead>
+            <tr>
+                <th scope="col">Hora</th>
+                <th scope="col">Lunes</th>
+                <th scope="col">Martes</th>
+                <th scope="col">Miércoles</th>
+                <th scope="col">Jueves</th>
+                <th scope="col">Viernes</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <th scope="row">8:30</th>
+                <!-- rowspan="2": esta celda ocupa esta fila y la siguiente -->
+                <td rowspan="2">Programación</td>
+                <td>Bases de datos</td>
+                <td rowspan="2">Sistemas</td>
+                <td>Lenguaje de marcas</td>
+                <td rowspan="2">Programación</td>
+            </tr>
+            <tr>
+                <th scope="row">9:25</th>
+                <!-- Aquí solo van las celdas de las columnas que no ocupa un rowspan de arriba -->
+                <td>Bases de datos</td>
+                <td>Entornos</td>
+            </tr>
+            <tr>
+                <th scope="row">10:20</th>
+                <td>FOL</td>
+                <td>Lenguaje de marcas</td>
+                <td>Inglés</td>
+                <td>Programación</td>
+                <td>Sistemas</td>
+            </tr>
+            <tr class="recreo">
+                <th scope="row">11:15</th>
+                <!-- colspan="5": una celda que ocupa las cinco columnas de los días -->
+                <td colspan="5">Recreo</td>
+            </tr>
+            <tr>
+                <th scope="row">11:45</th>
+                <td>Entornos</td>
+                <td>Programación</td>
+                <td>Bases de datos</td>
+                <td>Sistemas</td>
+                <td>Inglés</td>
+            </tr>
+        </tbody>
+        <tfoot>
+            <tr>
+                <th scope="row">Total</th>
+                <td colspan="5">20 horas lectivas en este tramo de mañana</td>
+            </tr>
+        </tfoot>
+    </table>
+</body>
+</html>

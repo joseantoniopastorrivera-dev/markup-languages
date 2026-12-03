@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<!--
+  Autor: JAPR · Fecha: 03/12/2026
+  Enunciado: escribe la receta de una tortilla de patatas usando los tres tipos de lista de HTML:
+  - una lista no ordenada (ul) de ingredientes, agrupados en "Para la tortilla" y "Opcional",
+    con una lista anidada dentro de cada grupo;
+  - una lista ordenada (ol) de pasos; el paso 3 tiene subpasos con letras (type="a");
+  - una lista de descripción (dl) con los datos de la receta: tiempo, raciones y dificultad.
+  Marca las cantidades con <data value="..."> y los consejos importantes con <strong>.
+  Añade una segunda lista ordenada que empiece en 5 (start) para "Si quieres cuajarla en el horno".
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Receta: tortilla de patatas</title>
+</head>
+<body>
+    <h1>Tortilla de patatas</h1>
+
+    <!-- Lista de descripción: término (dt) y su definición (dd) -->
+    <dl>
+        <dt>Tiempo</dt>
+        <dd><time datetime="PT45M">45 minutos</time></dd>
+        <dt>Raciones</dt>
+        <dd>4</dd>
+        <dt>Dificultad</dt>
+        <dd>Media</dd>
+    </dl>
+
+    <h2>Ingredientes</h2>
+    <!-- Lista no ordenada con listas anidadas: el ul de dentro va DENTRO del li -->
+    <ul>
+        <li>Para la tortilla
+            <ul>
+                <li><data value="5">5</data> huevos</li>
+                <li><data value="600">600 g</data> de patatas</li>
+                <li>Aceite de oliva virgen extra</li>
+                <li>Sal</li>
+            </ul>
+        </li>
+        <li>Opcional
+            <ul>
+                <li><data value="1">1</data> cebolla</li>
+            </ul>
+        </li>
+    </ul>
+
+    <h2>Preparación</h2>
+    <!-- Lista ordenada: el navegador numera solo -->
+    <ol>
+        <li>Pela las patatas y córtalas en láminas finas.</li>
+        <li>Fríelas a fuego medio con la cebolla hasta que estén blandas, <strong>sin que se doren</strong>.</li>
+        <li>Prepara la mezcla:
+            <ol type="a">
+                <li>Bate los huevos con una pizca de sal.</li>
+                <li>Escurre las patatas y añádelas al huevo.</li>
+                <li>Deja reposar cinco minutos.</li>
+            </ol>
+        </li>
+        <li>Cuaja la tortilla en la sartén y dale la vuelta con un plato.</li>
+    </ol>
+
+    <h3>Si quieres cuajarla en el horno</h3>
+    <!-- start hace que la numeración continúe desde el 5 -->
+    <ol start="5">
+        <li>Precalienta el horno a 180 °C.</li>
+        <li>Vierte la mezcla en un molde engrasado y hornea 20 minutos.</li>
+    </ol>
+</body>
+</html>

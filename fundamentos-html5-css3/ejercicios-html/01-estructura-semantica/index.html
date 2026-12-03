@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<!--
+  Autor: JAPR · Fecha: 03/12/2026
+  Enunciado: maqueta la página de inicio de una academia solo con etiquetas semánticas de HTML5
+  (header, nav, main, section, article, aside, footer), sin ningún div. Debe tener:
+  - una cabecera con el nombre de la academia y un menú de navegación de cuatro enlaces;
+  - una sección principal con dos artículos de noticias, cada uno con su título, fecha (time) y texto;
+  - una barra lateral con los próximos cursos;
+  - un pie con la dirección (address) y el año.
+  Usa un solo h1 y una jerarquía de títulos sin saltos (h1 > h2 > h3).
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Academia Isidra · Inicio</title>
+</head>
+<body>
+    <!-- Cabecera: logo o nombre del sitio y la navegación principal -->
+    <header>
+        <h1>Academia Isidra</h1>
+        <nav aria-label="Menú principal">
+            <ul>
+                <li><a href="#noticias" aria-current="page">Inicio</a></li>
+                <li><a href="#cursos">Cursos</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+                <li><a href="/acceso">Acceso alumnos</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- main: el contenido propio de esta página (solo puede haber uno) -->
+    <main>
+        <section id="noticias">
+            <h2>Últimas noticias</h2>
+
+            <!-- article: contenido que tendría sentido por sí solo (se podría publicar aparte) -->
+            <article>
+                <h3>Abrimos el plazo de matrícula de DAM</h3>
+                <p>Publicado el <time datetime="2026-12-01">1 de diciembre de 2026</time></p>
+                <p>Ya puedes reservar plaza para el ciclo de Desarrollo de Aplicaciones Multiplataforma.</p>
+            </article>
+
+            <article>
+                <h3>Taller gratuito de Git</h3>
+                <p>Publicado el <time datetime="2026-11-24">24 de noviembre de 2026</time></p>
+                <p>Aprende a trabajar con ramas y pull requests en una sesión práctica de dos horas.</p>
+            </article>
+        </section>
+    </main>
+
+    <!-- aside: contenido relacionado pero secundario -->
+    <aside id="cursos">
+        <h2>Próximos cursos</h2>
+        <ul>
+            <li>Python desde cero · <time datetime="2027-01-10">10 de enero</time></li>
+            <li>Bases de datos con MySQL · <time datetime="2027-02-07">7 de febrero</time></li>
+        </ul>
+    </aside>
+
+    <!-- footer: datos de contacto y legales -->
+    <footer id="contacto">
+        <address>
+            Calle Mayor, 1 · 28801 Alcalá de Henares ·
+            <a href="mailto:info@academia.example">info@academia.example</a>
+        </address>
+        <p><small>&copy; 2026 Academia Isidra</small></p>
+    </footer>
+</body>
+</html>

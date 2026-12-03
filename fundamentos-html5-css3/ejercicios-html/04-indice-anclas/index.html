@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<!--
+  Autor: JAPR · Fecha: 03/12/2026
+  Enunciado: crea una página larga de apuntes de Git con un índice al principio que lleve a cada
+  sección mediante anclas (href="#id"). Además:
+  - cada sección tiene un enlace "Volver al índice";
+  - un enlace externo a la documentación oficial que se abra en otra pestaña de forma segura
+    (target="_blank" con rel="noopener noreferrer");
+  - un enlace de correo con asunto (mailto:...?subject=...) y uno de teléfono (tel:);
+  - un enlace de descarga (download) de un fichero de texto generado con una URL data:;
+  - el código de los comandos marcado con <code> y las teclas con <kbd>.
+-->
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apuntes de Git</title>
+</head>
+<body>
+    <h1 id="indice">Apuntes de Git</h1>
+
+    <!-- Índice: cada enlace apunta al id de una sección con # -->
+    <nav aria-label="Índice">
+        <ol>
+            <li><a href="#instalar">Instalar y configurar</a></li>
+            <li><a href="#guardar">Guardar cambios</a></li>
+            <li><a href="#ramas">Trabajar con ramas</a></li>
+            <li><a href="#remoto">Subir a GitHub</a></li>
+        </ol>
+    </nav>
+
+    <section id="instalar">
+        <h2>1. Instalar y configurar</h2>
+        <p>Tras instalar Git, configura tu nombre con <code>git config --global user.name "Tu nombre"</code>.</p>
+        <p>Documentación oficial:
+            <!-- noopener impide que la página nueva controle esta pestaña -->
+            <a href="https://git-scm.com/doc" target="_blank" rel="noopener noreferrer">git-scm.com/doc</a>.
+        </p>
+        <p><a href="#indice">Volver al índice</a></p>
+    </section>
+
+    <section id="guardar">
+        <h2>2. Guardar cambios</h2>
+        <p>Añade los ficheros con <code>git add</code> y guarda con <code>git commit -m "mensaje"</code>.</p>
+        <p>Para salir del editor de Vim pulsa <kbd>Esc</kbd> y escribe <kbd>:wq</kbd>.</p>
+        <p><a href="#indice">Volver al índice</a></p>
+    </section>
+
+    <section id="ramas">
+        <h2>3. Trabajar con ramas</h2>
+        <p>Crea y cambia a una rama nueva con <code>git switch -c nueva-rama</code>.</p>
+        <p><a href="#indice">Volver al índice</a></p>
+    </section>
+
+    <section id="remoto">
+        <h2>4. Subir a GitHub</h2>
+        <p>Sube la rama con <code>git push -u origin nueva-rama</code> y abre una pull request.</p>
+        <p><a href="#indice">Volver al índice</a></p>
+    </section>
+
+    <footer>
+        <!-- Enlaces especiales: correo con asunto, teléfono y descarga -->
+        <p>
+            <a href="mailto:profe@instituto.example?subject=Duda%20de%20Git">Enviar una duda por correo</a> ·
+            <a href="tel:+34910000000">Llamar a secretaría</a> ·
+            <a href="data:text/plain;charset=utf-8,git%20status%0Agit%20add%20.%0Agit%20commit" download="chuleta-git.txt">Descargar la chuleta</a>
+        </p>
+    </footer>
+</body>
+</html>
