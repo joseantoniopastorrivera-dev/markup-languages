@@ -42,8 +42,9 @@
 
                 <xsl:for-each select="recursos/foto">
                     <figure>
-                        <!-- Dentro de las llaves vale cualquier expresión XPath, también concat -->
-                        <img src="img/{@archivo}" alt="{.}" width="{@ancho}">
+                        <!-- Dentro de las llaves vale cualquier expresión XPath, también concat.
+                             Las fotos no van en el repositorio: el navegador muestra el texto de alt -->
+                        <img src="{concat('img/', @archivo)}" alt="{.}" width="{@ancho}">
                             <xsl:if test="@destacada = 'si'">
                                 <xsl:attribute name="class">destacada</xsl:attribute>
                             </xsl:if>

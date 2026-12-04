@@ -23,8 +23,9 @@
         </xsl:copy>
     </xsl:template>
 
-    <!-- 2. La instrucción xml-stylesheet del original no debe pasar al nuevo fichero -->
-    <xsl:template match="processing-instruction()"/>
+    <!-- 2. La instrucción xml-stylesheet del original no debe pasar al nuevo fichero.
+         Tiene la misma prioridad por defecto (-0.5) que node(): priority="1" deshace el empate -->
+    <xsl:template match="processing-instruction()" priority="1"/>
 
     <!-- 3. Plantilla vacía: el nodo casa con ella y no se escribe nada, así que desaparece -->
     <xsl:template match="notaInterna"/>
