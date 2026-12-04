@@ -31,8 +31,8 @@ body {
     background-color: #10b981;
 }
 
-/* La destacada ocupa dos columnas y dos filas */
-.grande {
+/* La destacada ocupa dos columnas y dos filas; .foto.grande (0-2-0) empata con nth-child y gana por ir después */
+.foto.grande {
     grid-column: span 2;
     grid-row: span 2;
     background-color: #f59e0b;
