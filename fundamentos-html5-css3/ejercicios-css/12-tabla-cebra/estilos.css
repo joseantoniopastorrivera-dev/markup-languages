@@ -8,7 +8,8 @@ body {
 /* Contenedor con altura máxima y scroll: dentro se verá la cabecera fija */
 .contenedor-tabla {
     max-height: 260px;
-    overflow: auto; /* Scroll vertical y, en pantallas estrechas, también horizontal */
+    overflow-y: auto; /* Scroll vertical: la cabecera sticky se queda arriba */
+    overflow-x: auto; /* En pantallas estrechas, scroll horizontal */
     border: 1px solid #e5e7eb;
     border-radius: 0.5rem;
 }
@@ -60,8 +61,12 @@ body {
     background-color: #dbeafe;
 }
 
-/* Suspensos: las celdas que tienen el atributo data-nota */
-.notas td[data-nota] {
+/* Suspensos: ^= casa si el valor de data-nota empieza por esa cifra (de 0 a 4) */
+.notas td[data-nota^="0"],
+.notas td[data-nota^="1"],
+.notas td[data-nota^="2"],
+.notas td[data-nota^="3"],
+.notas td[data-nota^="4"] {
     color: #dc2626;
     font-weight: 600;
 }
