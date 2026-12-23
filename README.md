@@ -44,8 +44,8 @@ xsltproc ecosistema-xml-xsd-xslt/ejercicio-5-xslt/ejercicio5.xsl ecosistema-xml-
 | `fundamentos-html5-css3/ejercicios-html/` | 12 HTML exercises: semantic structure, lists, tables, anchors, figures, forms, `details` and `dl` | Pick the element by meaning, not by look |
 | `fundamentos-html5-css3/ejercicios-css/` | 12 CSS exercises: selectors, box model, Flexbox, Grid, positioning, media queries, variables, transitions and animations | Keep style out of the HTML |
 | `fundamentos-html5-css3/proyectos/` | 10 websites (landings, services, catalogues, a calculator layout), most of them multi-page, and a set of proposed CSS exercises | Combine structure and style into a full site |
-| `fundamentos-html5-css3/docs/` | Theory notes and cheat sheets for HTML5, CSS3, forms, Flexbox, Grid and media queries | Reference before practice |
-| `ecosistema-xml-xsd-xslt/ejercicio-N-dtd-xml/` | 10 XML documents validated against an external or internal DTD | Well-formed is not valid |
+| `fundamentos-html5-css3/docs/` | Theory notes and cheat sheets for HTML5, CSS3, forms, Flexbox, Grid and media queries | Read the notes before the exercises |
+| `ecosistema-xml-xsd-xslt/ejercicio-N-dtd-xml/` | 10 XML documents validated against an external or internal DTD | A well-formed document can still break its DTD |
 | `ecosistema-xml-xsd-xslt/ejercicio-N-xsd-xml/` | 10 XML documents validated against an XSD | Types and restrictions catch bad data |
 | `ecosistema-xml-xsd-xslt/xsd-xml-*/` | 2 XSD exercises: a contact form and an invoice | One schema per document type |
 | `ecosistema-xml-xsd-xslt/ejercicio-xsd-caso-final-*/` | 4 XSD case studies: temperatures, records, orders and a streaming catalogue | Model the domain before the schema |
